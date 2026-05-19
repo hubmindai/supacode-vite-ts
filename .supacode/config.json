@@ -1,0 +1,7 @@
+{
+  "template": "supacode-vite-ts",
+  "brandSystem": "v5",
+  "edisonVoice": true,
+  "supplyChainBudget": "conservative",
+  "outputMode": "spa"
+}

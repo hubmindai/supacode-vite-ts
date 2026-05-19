@@ -1,0 +1,18 @@
+{
+  "name": "supacode-vite-ts",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SupaCode Vite + TypeScript starter — no framework, Brand v5.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  },
+  "engines": { "node": ">=20.0.0" }
+}

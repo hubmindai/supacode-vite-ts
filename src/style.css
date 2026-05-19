@@ -1,0 +1,87 @@
+:root {
+  --color-cream: #F4F4F1;
+  --color-cream-deep: #ECEBE5;
+  --color-paper: #FBFAF6;
+  --color-ink: #1A1A1A;
+  --color-ink-soft: #2E2E2C;
+  --color-mute: #6C6A63;
+  --color-coral: #D85A3E;
+  --color-coral-deep: #B84628;
+
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+}
+
+h1, h2 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.012em;
+}
+
+button {
+  font-family: var(--font-sans);
+  background: var(--color-ink);
+  color: var(--color-paper);
+  border: 1px solid var(--color-ink);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+button:hover { background: var(--color-ink-soft); }
+button:focus-visible { outline: 2px solid var(--color-coral); outline-offset: 2px; }
+
+code {
+  font-family: var(--font-mono);
+  background: var(--color-cream-deep);
+  padding: 0.08em 0.35em;
+  font-size: 0.88em;
+}
+
+#app {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+.meta-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-coral);
+  margin-bottom: 0.75rem;
+}
+.hero { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.02; margin-bottom: 1.5rem; }
+.lede { font-size: 1.1rem; color: var(--color-ink-soft); max-width: 50ch; line-height: 1.6; margin-bottom: 2rem; }
+.quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.25rem;
+  color: var(--color-coral-deep);
+  max-width: 50ch;
+  border-top: 1px solid var(--color-cream-deep);
+  border-bottom: 1px solid var(--color-cream-deep);
+  padding: 1.25rem 0;
+}
+.quote-attr {
+  display: block;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-mute);
+  margin-top: 0.5rem;
+}
+.counter-area { display: flex; align-items: center; gap: 1rem; font-family: var(--font-mono); margin-top: 1rem; }
